@@ -4,9 +4,10 @@
 # do not ignore files ending with slash (directories)
 !*/
 
-# do not ignore files ending with `.json` and `.sh`
+# do not ignore files ending with `.json`, `.sh` and `.ps1`
 !*.json
 !*.sh
+!*.ps1
 
 # however, do ignore the selected/installed theme
 doineann.omp.json
